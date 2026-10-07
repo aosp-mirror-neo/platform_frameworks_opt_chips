@@ -24,6 +24,6 @@
     <string name="accessbility_suggestion_dropdown_closed" msgid="91481373431329121">"Không có đề xuất nào"</string>
     <string name="dropdown_delete_button_desc" msgid="4359394656487762022">"Xóa <xliff:g id="CONTACT">%s</xliff:g> khỏi người nhận"</string>
     <string name="chips_action_copy" msgid="6984158516334578792">"Sao chép"</string>
-    <string name="chips_action_cancel" msgid="2582257014578396781">"Hủy"</string>
+    <string name="chips_action_cancel" msgid="2582257014578396781">"Huỷ"</string>
     <string name="chips_permission_text" msgid="5601284803674008863">"Cho phép đề xuất liên hệ"</string>
 </resources>
